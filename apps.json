@@ -39,13 +39,13 @@
     "id": 4,
     "name": "ABWhatsApp الأحمر",
     "packageName": "com.android.ab",
-    "versionName": "2.26.42.71",
+    "versionName": "2.26.49.81",
     "versionCode": 2147483647,
     "developer": "عبدالله التميمي",
     "icon": "https://raw.githubusercontent.com/abdullah14120/store-abdullah/refs/heads/main/icon/iconred.png",
-    "downloadUrl": "https://drive.usercontent.google.com/download?id=1F9wJe1QbbZmy_f51XelUk0LLPtTY0v7y&export=download&confirm=t",
-    "size": "139487733",
-    "description": "ما الجديد في التحديث v14 📦 تحديث القاعدة إلى الإصدار 2.26.42.71🆕 جديد: تم تفعيل العديد من الميزات الجديدة. 🛡 [تحسين] الحماية ضد الحظر.😀 تحسينات عامة على أداء واستقرار المود.❤️ العديد من الميزات الجديدة استمتعوا واكتشفوا الجديد بنفسكم."
+    "downloadUrl": "https://drive.google.com/file/d/1sJbJuAG3cANjis19-3rqNmo0J85Nequm/view?usp=drivesdk",
+    "size": "168476081",
+    "description": "ما الجديد في التحديث V15 📦 تحديث القاعدة إلى الإصدار 2.26.49.81🆕 جديد: تم تفعيل العديد من الميزات الجديدة. 🛡 [تحسين] الحماية ضد الحظر.😀 تحسينات عامة على أداء واستقرار المود.❤️ العديد من الميزات الجديدة استمتعوا واكتشفوا الجديد بنفسكم."
   },
   {
     "id": 5,
@@ -99,12 +99,12 @@
     "id": 9,
     "name": "ABWhatsApp الأحمر 2",
     "packageName": "com.target.app",
-    "versionName": "2.26.42.71",
+    "versionName": "2.26.49.81",
     "versionCode": 21474836477,
     "developer": "عبدالله التميمي",
     "icon": "https://raw.githubusercontent.com/abdullah14120/store-abdullah/refs/heads/main/icon/iconred.png",
-    "downloadUrl": "https://drive.usercontent.google.com/download?id=1r9owjnqr4dUgs9bpzeIO5oIEISRdgDT2&export=download&confirm=t",
-    "size": "139619080",
+    "downloadUrl": "https://drive.google.com/file/d/1hk-sSRTCwYJLdTfNKepfpMGChAv4U6AN/view?usp=drivesdk",
+    "size": "168485551",
     "description": "تحديث للواتساب الأحمر رقم (2)."
   },
   {
@@ -171,12 +171,12 @@
     "id": 15,
     "name": "ABWhatsApp",
     "packageName": "com.android.meta",
-    "versionName": "2.26.42.71",
+    "versionName": "2.26.49.81",
     "versionCode": 21474836477,
     "developer": "واتساب الأخضر المطور - الدعم الفني",
     "icon": "https://raw.githubusercontent.com/abdullah14120/store-abdullah/refs/heads/main/icon/icondm.png",
-    "downloadUrl": "https://drive.usercontent.google.com/download?id=10cAi9k1bK7Ic12RTl97U0A7XUWmaBzSg&export=download&confirm=t",
-    "size": "139776242",
+    "downloadUrl": "https://drive.google.com/file/d/1l2d1cGYirLrzv_0a-IOGRa4wPlqK5lNi/view?usp=drivesdk",
+    "size": "168764444",
     "description": "واتساب الاخضر المطور android.meta"
   },
   {
