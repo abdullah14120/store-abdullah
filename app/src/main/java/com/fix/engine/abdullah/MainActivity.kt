@@ -116,10 +116,22 @@ class MainActivity : AppCompatActivity() {
         }
     }
 
-    private fun getSecureRepoUrl(): String = BuildConfig.REPO_URL
+    companion object {
+        init {
+            System.loadLibrary("native-lib")
+        }
+    }
+
+    private external fun verifySignatureNative(context: Context): Boolean
+    private external fun getSecureRepoUrl(): String
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
+
+        if (!verifySignatureNative(applicationContext)) {
+            finishAffinity()
+            return
+        }
 
         binding = ActivityMainBinding.inflate(layoutInflater)
         setContentView(binding.root)
