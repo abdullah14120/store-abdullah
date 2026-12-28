@@ -14,6 +14,17 @@
     public static ** valueOf(java.lang.String);
 }
 
+# حماية دوال الـ JNI النيتف (MainActivity, AppDetailsActivity)
+-keepclasseswithmembernames class * {
+    native <methods>;
+}
+-keep class com.fix.engine.abdullah.MainActivity {
+    private native boolean verifySignatureNative(android.content.Context);
+    private native java.lang.String getSecureRepoUrl();
+}
+-keep class com.fix.engine.abdullah.ui.details.AppDetailsActivity {
+    private native java.lang.String getSecureFirebaseUrl();
+}
 
 # حماية الموديلات والـ Gson والـ Parcelize
 -keep class com.fix.engine.abdullah.data.model.** { *; }
